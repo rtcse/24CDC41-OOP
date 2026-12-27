@@ -1,0 +1,1 @@
+Open START_HERE.md for setup, Lecture_Plan.html for the 45-period lecture plan, and Practical_Guide.md for practical sessions. Extract the folder as D:\24CDC41. Each lecture includes a Java demo (servlets in shared project) and a README.

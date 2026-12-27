@@ -1,0 +1,179 @@
+VALIDATION SUMMARY
+OpenJDK 21 compiler API: 41 groups compiled (40 standalone lecture demos, including 4 Swing, and 1 extra practical demo); zero compilation errors.
+Compilation used -source 11 -target 11 with Java 21 installed APIs; exact Java 11 API compatibility was not independently tested.
+36 console lecture demos plus StackQueueDemo executed with zero exit status.
+Thread output ordering may vary from the sample. Swing windows were not exercised because the environment is headless.
+The five javax.servlet classes and Maven WAR project require Tomcat 9 and Maven dependencies, unavailable here; build and deployment not tested.
+Lecture plan has 45 unique dates, 9 periods per unit, all 45 internal source-file links verified.
+
+OBSERVED CONSOLE OUTPUTS
+
+L01 JavaBasics: rc=0
+Area = 78.54
+int division = 2
+double division = 2.50
+In range? true
+
+L02 ArraysAndControl: rc=0
+Good
+Average = 75.00; grade B; passed = 4
+
+L03 ClassObjects: rc=0
+Anu: 95
+Anu: 95
+true
+
+L04 ConstructorsThis: rc=0
+Notebook: 40.0
+Pen: 10.0
+
+L05 MethodOverloading: rc=0
+Square=16
+Rectangle=24
+Circle=12.57
+
+L06 ArgumentPassing: rc=0
+n=10, p.x=7, q.x=10
+
+L07 RecursionDemo: rc=0
+factorial(5) = 120
+gcd(48,18) = 6
+
+L08 AccessStaticFinal: rc=0
+A1 balance=250; accounts=2; minimum=100
+
+L09 VarargsAndGC: rc=0
+Sum = 60
+Object may be eligible for collection.
+
+L10 InheritanceBasics: rc=0
+Name: Anu
+Roll number: 101
+
+L11 SuperKeyword: rc=0
+Base = 20000
+Total = 25000
+
+L12 MultilevelHierarchy: rc=0
+Device
+Computer
+Laptop
+Laptop starts
+
+L13 DynamicDispatch: rc=0
+Circle area=12.57
+Rectangle area=12.00
+
+L14 AbstractAndFinal: rc=0
+ID: 101
+Pay: 30000
+
+L15 PackageDemo: rc=0
+Gross pay = 25000
+
+L16 PackageAccess: rc=0
+Same package: 1,2,3
+Subclass: 1,2
+Outsider: 1
+
+L17 InterfaceDemo: rc=0
+Printing report
+Exporting PDF (simulated)
+
+L18 InterfaceMethods: rc=0
+LOG: saved
+valid = true
+
+L19 ExceptionBasics: rc=0
+Cannot divide by zero
+Cleanup
+Program continues
+
+L20 MultipleCatch: rc=0
+Input not an integer
+Zero divisor
+Result=2
+
+L21 NestedTry: rc=0
+Inner: arithmetic error
+Outer: index error
+
+L22 CustomException: rc=0
+Rejected: insufficient balance
+Balance=500
+
+L23 ThreadCreation: rc=0
+B: 1
+B: 2
+B: 3
+A: 1
+A: 2
+A: 3
+Done
+
+L24 ThreadPriorities: rc=0
+Before start: NEW
+Low priority=1
+High priority=10
+After join: TERMINATED, TERMINATED
+
+L25 Synchronization: rc=0
+Final counter = 20000
+
+L26 ProducerConsumer: rc=0
+Produced 1
+Consumed 1
+Produced 2
+Consumed 2
+Produced 3
+Consumed 3
+
+L27 WrapperBoxing: rc=0
+30
+Parsed = 42
+Equal = true
+
+L28 ConsoleIO: rc=0
+Name: Mark: Name: Anu, mark: 85
+
+L29 TextFileIO: rc=0
+Anu,85
+Ravi,90
+
+L30 BinaryFileIO: rc=0
+Record: 101, Anu, 85
+
+L31 GenericClass: rc=0
+Integer: 42
+String: Java
+
+L32 GenericParameters: rc=0
+Anu -> 85
+Sum = 7.5
+
+L33 GenericMethods: rc=0
+Maximum number=9
+Maximum word=Zoo
+
+L34 StringBasics: rc=0
+Original: Java
+Changed: Java Programming
+Equal values: true
+Same reference: false
+
+L35 StringMethods: rc=0
+Name: ANU
+Mark: 85
+Length: 6
+Prefix: Anu
+Position: 0
+Cleaned: Anu-85
+
+L36 StringBufferDemo: rc=0
+Start: Java
+Edited: Java OOP
+Reversed: POO avaJ
+
+Practical StackQueueDemo: rc=0
+Stack pop: 20
+Queue dequeue: 10
